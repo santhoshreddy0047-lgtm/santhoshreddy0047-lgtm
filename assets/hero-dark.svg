@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-labelledby="heroTitleDark heroDescDark">
+  <title id="heroTitleDark">Varanasi Santhosh Reddy — AI/ML Engineer</title>
+  <desc id="heroDescDark">Animated technical header for Varanasi Santhosh Reddy, AI/ML Engineer.</desc>
+  <defs>
+    <pattern id="techGridDark" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.85" stroke-opacity="0.75" />
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="36 36" dur="20s" repeatCount="indefinite" />
+    </pattern>
+
+    <radialGradient id="gridMaskGradDark" cx="50%" cy="50%" r="62%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08" />
+    </radialGradient>
+    <mask id="gridMaskDark">
+      <rect width="900" height="220" fill="url(#gridMaskGradDark)" />
+    </mask>
+
+    <!-- More noticeable, sophisticated flowing blue gradient (7.5s loop) -->
+    <linearGradient id="nameFlowDark" x1="0%" y1="0%" x2="200%" y2="0%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="18%" stop-color="#CBD5E1" />
+      <stop offset="36%" stop-color="#3B82F6" />
+      <stop offset="48%" stop-color="#93C5FD" />
+      <stop offset="56%" stop-color="#60A5FA" />
+      <stop offset="68%" stop-color="#2563EB" />
+      <stop offset="84%" stop-color="#CBD5E1" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-900 0" to="900 0" dur="7.5s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Crisp specular light reflection sweep (8s loop) -->
+    <linearGradient id="nameSheenDark" x1="0%" y1="0%" x2="100%" y2="0%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.38" />
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-900 0" to="900 0" dur="8s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="ruleFlowDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0" />
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0" />
+    </linearGradient>
+
+    <path id="trackTopDark" d="M 48 26 L 310 26 L 338 42 L 852 42" />
+    <path id="trackBotDark" d="M 852 194 L 590 194 L 562 178 L 48 178" />
+  </defs>
+
+  <style>
+    .hero-name {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      font-size: 44px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+    .hero-role {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      fill: #60A5FA;
+    }
+    .hero-spec {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      font-size: 13.5px;
+      font-weight: 500;
+      letter-spacing: 0.035em;
+      fill: #CBD5E1;
+    }
+    .spec-hl-1 { animation: specGlowDark 9s ease-in-out 0s infinite; }
+    .spec-hl-2 { animation: specGlowDark 9s ease-in-out 3s infinite; }
+    .spec-hl-3 { animation: specGlowDark 9s ease-in-out 6s infinite; }
+    .role-bracket { animation: bracketPulse 6s ease-in-out infinite; }
+    @keyframes specGlowDark {
+      0%, 100% { fill: #CBD5E1; }
+      18% { fill: #F8FAFC; }
+      36% { fill: #CBD5E1; }
+    }
+    @keyframes bracketPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .spec-hl-1, .spec-hl-2, .spec-hl-3, .role-bracket { animation: none; }
+    }
+  </style>
+
+  <rect width="900" height="220" rx="12" fill="#0F172A" />
+  <rect width="900" height="220" rx="12" fill="url(#techGridDark)" mask="url(#gridMaskDark)" />
+  <rect x="0.5" y="0.5" width="899" height="219" rx="11.5" fill="none" stroke="#1E293B" stroke-width="1" />
+
+  <use href="#trackTopDark" fill="none" stroke="#1E293B" stroke-width="1" />
+  <use href="#trackBotDark" fill="none" stroke="#1E293B" stroke-width="1" />
+
+  <circle r="2.4" fill="#60A5FA" opacity="0.9">
+    <animateMotion dur="16s" repeatCount="indefinite"><mpath href="#trackTopDark" /></animateMotion>
+  </circle>
+  <circle r="2.4" fill="#2563EB" opacity="0.9">
+    <animateMotion dur="18s" repeatCount="indefinite"><mpath href="#trackBotDark" /></animateMotion>
+  </circle>
+
+  <path d="M 22 36 L 22 20 L 38 20" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-opacity="0.75" />
+  <path d="M 878 184 L 878 200 L 862 200" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-opacity="0.75" />
+
+  <text x="450" y="84" text-anchor="middle" class="hero-name" fill="url(#nameFlowDark)">VARANASI SANTHOSH REDDY</text>
+  <text x="450" y="84" text-anchor="middle" class="hero-name" fill="url(#nameSheenDark)">VARANASI SANTHOSH REDDY</text>
+
+  <rect x="260" y="101" width="380" height="1.5" fill="url(#ruleFlowDark)" />
+
+  <line x1="312" y1="129" x2="344" y2="129" stroke="#2563EB" stroke-width="1.6" class="role-bracket" />
+  <text x="450" y="134" text-anchor="middle" class="hero-role">AI/ML ENGINEER</text>
+  <line x1="556" y1="129" x2="588" y2="129" stroke="#2563EB" stroke-width="1.6" class="role-bracket" />
+
+  <text x="450" y="169" text-anchor="middle" class="hero-spec">
+    <tspan class="spec-hl-1">Machine Learning  ·  Generative AI</tspan>
+    <tspan fill="#60A5FA">  ·  </tspan>
+    <tspan class="spec-hl-2">Large Language Models  ·  RAG</tspan>
+    <tspan fill="#60A5FA">  ·  </tspan>
+    <tspan class="spec-hl-3">AI Agents  ·  Data Analytics</tspan>
+  </text>
+</svg>

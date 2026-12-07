@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" width="22" height="22" aria-hidden="true">
+  <path id="churnWave" d="M 2 15 Q 6 6, 11 11 T 20 7" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" />
+  <circle r="2.2" fill="#60A5FA">
+    <animateMotion dur="8s" repeatCount="indefinite">
+      <mpath href="#churnWave" />
+    </animateMotion>
+  </circle>
+</svg>

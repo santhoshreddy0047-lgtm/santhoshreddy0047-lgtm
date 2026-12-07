@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" width="22" height="22" aria-hidden="true">
+  <polygon points="11,2 20,11 11,20 2,11" fill="none" stroke="#2563EB" stroke-width="1.5" />
+  <polygon points="11,6 16,11 11,16 6,11" fill="none" stroke="#60A5FA" stroke-width="1.4">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="9s" repeatCount="indefinite" />
+  </polygon>
+</svg>

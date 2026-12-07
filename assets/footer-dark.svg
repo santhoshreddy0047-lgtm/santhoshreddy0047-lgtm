@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="900" height="72" aria-hidden="true">
+  <defs>
+    <pattern id="fGridDark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.65" />
+    </pattern>
+    <linearGradient id="footerFadeDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0" />
+      <stop offset="25%" stop-color="#2563EB" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.95" />
+      <stop offset="75%" stop-color="#2563EB" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="waveTileDark" width="300" height="72" patternUnits="userSpaceOnUse">
+      <path d="M 0 42 Q 75 20, 150 42 T 300 42" fill="none" stroke="#2563EB" stroke-width="1.4" stroke-opacity="0.55" />
+      <path d="M 0 30 Q 75 52, 150 30 T 300 30" fill="none" stroke="#60A5FA" stroke-width="1.2" stroke-opacity="0.45" />
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="300 0" dur="14s" repeatCount="indefinite" />
+    </pattern>
+  </defs>
+  <rect width="900" height="72" rx="10" fill="#0F172A" />
+  <rect width="900" height="72" rx="10" fill="url(#fGridDark)" />
+  <rect width="900" height="72" rx="10" fill="url(#waveTileDark)" />
+  <rect x="0.5" y="0.5" width="899" height="71" rx="9.5" fill="none" stroke="#1E293B" stroke-width="1" />
+  <line x1="60" y1="36" x2="840" y2="36" stroke="url(#footerFadeDark)" stroke-width="1.2" />
+  <circle cx="120" cy="36" r="2" fill="#60A5FA">
+    <animate attributeName="cx" values="80;820;80" dur="16s" repeatCount="indefinite" />
+  </circle>
+</svg>

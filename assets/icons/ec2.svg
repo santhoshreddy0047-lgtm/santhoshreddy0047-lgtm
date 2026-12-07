@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-label="Amazon EC2">
+  <rect x="6" y="6" width="20" height="20" rx="2.5" fill="#ED7100" />
+  <rect x="11" y="11" width="10" height="10" rx="1" fill="#FF9900" stroke="#FFFFFF" stroke-width="1.4" />
+  <path d="M12 2 V6 M20 2 V6 M12 26 V30 M20 26 V30 M2 12 H6 M2 20 H6 M26 12 H30 M26 20 H30" stroke="#FF9900" stroke-width="2" stroke-linecap="round" />
+</svg>
